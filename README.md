@@ -37,7 +37,7 @@ Einrichten, einmalig, in Claude Code eingeben (im Editor unter Einstellungen gib
 /plugin install deskdash@deskdash
 ```
 
-Danach Claude Code neu starten. Das Plugin spricht nur mit der PC-App auf demselben PC. Mehr dazu: [claude-plugin/README.md](claude-plugin/README.md).
+Vorher muss **Git** installiert sein (Prüfen: `git --version`, Installieren: `winget install --id Git.Git -e`, danach PowerShell und Claude Code neu öffnen). Danach Claude Code neu starten. Das Plugin spricht nur mit der PC-App auf demselben PC. Mehr dazu: [claude-plugin/README.md](claude-plugin/README.md).
 
 Hinweis: Damit ein Handy Berechtigungen erlauben darf, schaltest du es am PC frei: Einstellungen, "Claude-Code-Freigaben", Handy antippen und bestätigen.
 
