@@ -1,6 +1,6 @@
 {
   "name": "deskdash",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Schickt Claude-Code-Meldungen und Freigabe-Fragen an dein Desk Dashboard (Handy). Braucht die Desk-Dashboard-PC-App.",
   "keywords": ["desk-dashboard", "notifications", "approvals"]
 }
