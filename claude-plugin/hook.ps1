@@ -2,6 +2,9 @@
 param([string]$Path = 'notice')
 $ErrorActionPreference = 'Stop'
 try {
+    # Claude Code sendet UTF-8; ohne das liest PowerShell mit der Konsolen-Codepage (aus ü wird Müll).
+    [Console]::InputEncoding = New-Object Text.UTF8Encoding($false)
+    [Console]::OutputEncoding = New-Object Text.UTF8Encoding($false)
     $body = [Console]::In.ReadToEnd()
     $token = [Environment]::GetEnvironmentVariable('DESKDASH_HOOK_TOKEN', 'User')
     if (-not $token) { exit 0 }
