@@ -5,6 +5,7 @@ Dein Android-Handy als Schreibtisch-Dashboard, gesteuert von deinem Windows-PC. 
 ## Installieren
 
 1. **PC:** [DeskDashboard.exe](https://github.com/Movistt/deskdash-releases/releases/latest/download/DeskDashboard.exe) laden und starten.
+   Es gibt keinen Installer: Leg die Datei zuerst in einen festen Ordner (zum Beispiel `C:\Users\<Name>\DeskDashboard`) und starte sie von dort, nicht aus "Downloads". Der Dateiname muss `DeskDashboard.exe` bleiben, sonst klappen Updates nicht.
    Windows zeigt eventuell "Unbekannter Herausgeber": auf "Weitere Informationen" und "Trotzdem ausführen" klicken.
    Danach die Firewall-Frage einmal mit Ja beantworten.
 2. **Handy (Android):** [app.apk](https://github.com/Movistt/deskdash-releases/releases/latest/download/app.apk) laden und installieren.
