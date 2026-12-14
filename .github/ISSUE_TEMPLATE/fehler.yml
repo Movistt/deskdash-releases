@@ -1,0 +1,26 @@
+name: Fehler melden
+description: Etwas funktioniert nicht richtig
+labels: ["bug"]
+body:
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Was hast du gemacht, was hast du erwartet, was ist stattdessen passiert?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version der PC-App
+      description: Steht in den Einstellungen ganz unten.
+  - type: input
+    id: handy
+    attributes:
+      label: Handy-Modell und Android-Version
+      placeholder: z.B. Pixel 8, Android 15
+  - type: textarea
+    id: log
+    attributes:
+      label: Protokoll (optional)
+      description: In den Einstellungen "Protokoll öffnen", dann hier die letzten Zeilen einfügen. Keine Passwörter oder Schlüssel einfügen.
