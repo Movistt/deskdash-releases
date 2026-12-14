@@ -1,0 +1,11 @@
+{
+  "name": "deskdash",
+  "owner": { "name": "Desk Dashboard" },
+  "plugins": [
+    {
+      "name": "deskdash",
+      "source": "./claude-plugin",
+      "description": "Claude-Meldungen und Freigaben auf dem Handy (Desk Dashboard)"
+    }
+  ]
+}
