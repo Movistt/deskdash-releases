@@ -60,3 +60,32 @@ Hilft nichts davon? Dann bitte ein [Issue eröffnen](https://github.com/Movistt/
 - Die letzten Zeilen aus `%APPDATA%\DeskDashboard\log.txt`. Schau vorher kurz drüber, ob da nichts Persönliches steht.
 
 Ideen und Wünsche sind genauso willkommen, ebenfalls als Issue.
+
+## Datenschutz
+
+Desk Dashboard hat keinen eigenen Server und sammelt nichts über dich. Handy und PC reden nur direkt miteinander (WLAN oder Bluetooth, verschlüsselt). Zugangsdaten und Kopplungsschlüssel bleiben auf deinem PC (an dein Windows-Konto gebunden) und auf deinem Handy.
+
+Der PC spricht nur dann mit dem Internet, wenn du die jeweilige Kachel benutzt:
+
+- **GitHub:** Update-Suche. GitHub sieht dabei deine IP-Adresse.
+- **Spotify, Steam, Discord:** nur wenn du das Konto verbunden hast.
+- **Stundenplan:** der Kalender-Link, den du selbst einfügst.
+- **Liedtexte:** Titel und Interpret gehen an lrclib.net.
+
+Was die Claude-Erweiterung sieht (Meldungen, Berechtigungsfragen), geht nur an die PC-App auf demselben PC und von dort an dein gekoppeltes Handy.
+
+## Prüfen, ob die Dateien echt sind
+
+Bei jedem [Release](https://github.com/Movistt/deskdash-releases/releases) stehen die SHA-256-Prüfsummen von `DeskDashboard.exe` und `app.apk`. Vergleichen mit:
+
+```
+Get-FileHash .\DeskDashboard.exe -Algorithm SHA256
+```
+
+Die Programme sind nicht digital signiert, deshalb warnt Windows beim ersten Start.
+
+## Lizenz und Haftung
+
+Desk Dashboard ist Freeware: Du darfst es kostenlos benutzen und unverändert weitergeben. Verändern, zerlegen oder verkaufen ist nicht erlaubt. Siehe [LICENSE](LICENSE). Es gibt keine Garantie, die Nutzung geschieht auf eigene Verantwortung.
+
+Nicht verbunden mit Spotify, Discord, Steam, Google oder Anthropic. Alle Namen gehören ihren Besitzern.
