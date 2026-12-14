@@ -50,3 +50,13 @@ Wer Vorab-Versionen testen will, bekommt von mir einen persönlichen Beta-Key. E
 - **Handy findet den PC nicht:** gleiches WLAN? Firewall-Frage beim ersten Start mit Ja beantwortet? Sonst den QR-Code neu scannen.
 - **Update kommt nicht:** Läuft die PC-App (Tray-Symbol)? Dann "Nach Update suchen" drücken. Das Protokoll liegt unter `%APPDATA%\DeskDashboard\log.txt`.
 - **Claude-Meldungen kommen nicht an:** Plugin installiert und Claude Code neu gestartet? In einem neuen Chat testen.
+
+## Fehler melden und Ideen
+
+Hilft nichts davon? Dann bitte ein [Issue eröffnen](https://github.com/Movistt/deskdash-releases/issues/new). Bitte dazuschreiben:
+
+- Was du gemacht hast und was passiert ist (am besten mit Screenshot).
+- Deine Version (steht in "Desk Dashboard öffnen", Einstellungen).
+- Die letzten Zeilen aus `%APPDATA%\DeskDashboard\log.txt`. Schau vorher kurz drüber, ob da nichts Persönliches steht.
+
+Ideen und Wünsche sind genauso willkommen, ebenfalls als Issue.
