@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      { "matcher": "*", "hooks": [ { "type": "http", "url": "http://127.0.0.1:51517/claude/permission", "headers": { "Authorization": "Bearer $DESKDASH_HOOK_TOKEN" }, "allowedEnvVars": ["DESKDASH_HOOK_TOKEN"], "timeout": 150 } ] }
+    ],
+    "Notification": [
+      { "hooks": [ { "type": "http", "url": "http://127.0.0.1:51517/claude/notice", "headers": { "Authorization": "Bearer $DESKDASH_HOOK_TOKEN" }, "allowedEnvVars": ["DESKDASH_HOOK_TOKEN"], "timeout": 10 } ] }
+    ],
+    "PostToolUse": [
+      { "hooks": [ { "type": "http", "url": "http://127.0.0.1:51517/claude/notice", "headers": { "Authorization": "Bearer $DESKDASH_HOOK_TOKEN" }, "allowedEnvVars": ["DESKDASH_HOOK_TOKEN"], "timeout": 10 } ] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [ { "type": "http", "url": "http://127.0.0.1:51517/claude/notice", "headers": { "Authorization": "Bearer $DESKDASH_HOOK_TOKEN" }, "allowedEnvVars": ["DESKDASH_HOOK_TOKEN"], "timeout": 10 } ] }
+    ],
+    "Stop": [
+      { "hooks": [ { "type": "http", "url": "http://127.0.0.1:51517/claude/notice", "headers": { "Authorization": "Bearer $DESKDASH_HOOK_TOKEN" }, "allowedEnvVars": ["DESKDASH_HOOK_TOKEN"], "timeout": 10 } ] }
+    ]
+  }
+}
